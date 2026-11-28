@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Univers Canin — Le meilleur ami de votre chien</title>
+    <meta name="description" content="Univers Canin — Le meilleur ami de votre chien. Trouvez un dresseur professionnel, un vétérinaire de confiance ou une boutique canine près de chez vous." />
+    <meta property="og:title" content="Univers Canin — Le meilleur ami de votre chien" />
+    <meta property="og:description" content="Plateforme de mise en relation entre propriétaires de chiens et professionnels du monde canin : dresseurs, vétérinaires et boutiques." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0D0D0D" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('uc_theme');
+          var isDark = t !== 'light';
+          document.documentElement.classList.toggle('dark', isDark);
+          document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute('content', isDark ? '#0D0D0D' : '#F6F7F9');
+        } catch (e) {}
+      })();
+    </script>
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Univers Canin" />
+    <link rel="icon" type="image/png" href="/assets/aistudio/Embl_me_dor__Univers_Canin-removebg-preview_f0c6e84d.png" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/Embl_me_dor__Univers_Canin-removebg-preview_f0c6e84d.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-[#F6F7F9] text-slate-900 dark:bg-[#0D0D0D] dark:text-white antialiased selection:bg-[#D4AF37]/30 selection:text-[#785300] dark:selection:text-[#F6E29C]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

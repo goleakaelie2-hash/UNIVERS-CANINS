@@ -1,0 +1,6 @@
+{
+  "name": "Univers Canin",
+  "description": "Univers Canin — Le meilleur ami de votre chien. Plateforme de mise en relation entre propriétaires de chiens, dresseurs, vétérinaires et boutiques canines.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
